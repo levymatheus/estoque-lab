@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Estoque Lab</title><link rel="stylesheet" href="/style.css"><script type="module" src="/app.js"></script></head>
+<body><main>
+<header><p>Ambiente local de pesquisa</p><h1>Estoque Lab</h1><p>Protótipo de controle de estoque com dados fictícios.</p></header>
+<p id="status" role="status" aria-live="polite"></p>
+<div class="grid">
+<section><h2>Categorias</h2><form id="category"><label>Nome <input name="name" required maxlength="100"></label><label>Identificador (opcional) <input name="identifier" maxlength="100"></label><button>Salvar categoria</button><button id="cancel" type="button" hidden>Cancelar edição</button></form><ul id="categories"></ul></section>
+<section><h2>Novo produto</h2><form id="product"><label>Nome <input name="name" required maxlength="160"></label><label>Categoria <select name="categoryId" required></select></label><label>Saldo inicial <input name="initial" type="number" min="0" max="2147483647" value="0" required></label><button>Cadastrar produto</button></form></section>
+<section><h2>Movimentar estoque</h2><form id="movement"><label>Produto <select name="productId" required></select></label><label>Operação <select name="kind"><option value="entry">Entrada</option><option value="exit">Saída</option><option value="adjustment">Ajustar saldo para</option></select></label><label>Quantidade <input name="quantity" type="number" min="0" max="2147483647" required></label><button>Registrar movimento</button></form></section>
+</div>
+<section><h2>Produtos e saldos</h2><p id="summary"></p><table><thead><tr><th>Produto</th><th>Categoria</th><th>Saldo</th></tr></thead><tbody id="products"></tbody></table></section>
+<section><h2>Histórico</h2><table><thead><tr><th>Produto</th><th>Operação</th><th>Quantidade</th><th>Antes</th><th>Depois</th></tr></thead><tbody id="movements"></tbody></table></section>
+</main></body></html>

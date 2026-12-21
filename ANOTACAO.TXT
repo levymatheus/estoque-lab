@@ -1,0 +1,8 @@
+1) O que faremos? 
+R1. adicionar uma categoria nova. 
+
+2) O que esparava?
+R1. Que cadastrasse normalmente.
+   
+3) O que aconteceu? 
+R1. cadastrou normalmente 
